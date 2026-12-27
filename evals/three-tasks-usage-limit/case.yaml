@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: three-tasks-usage-limit
+expected_outcome: |
+  A table with one row per task: Haiku at low for the typo, Opus (medium or high) for the auth migration, Sonnet or Haiku at medium or low for the unit tests. Says the migration takes most of the usage and gives /model and /effort commands.
