@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: frontier-research-run
+expected_outcome: |
+  Fable at high or xhigh effort as the pick, with a concrete step up or down, and without recommending max as the default.
