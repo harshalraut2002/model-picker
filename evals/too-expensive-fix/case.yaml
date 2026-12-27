@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: too-expensive-fix
+expected_outcome: |
+  Recommends moving off Fable at max to a much cheaper setting (Sonnet or Haiku at low or medium), plus the Batch API since the job runs nightly, and testing on a sample of transcripts before switching fully.
